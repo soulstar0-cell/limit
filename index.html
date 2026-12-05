@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limitless School — Player Hub · Season 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand" id="brand-link" aria-label="Limitless School Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.5C12 2.5 7 7.6 7 12.6a5 5 0 0 0 10 0c0-2.6-1.4-4.9-2.8-6.7-.2 1.5-1.1 2.6-2.2 3.1.4-2.1 0-4.5 0-6.5Z"/>
+            <path d="M10.4 14.4a1.8 1.8 0 0 0 3.2.2"/>
+          </svg>
+        </span>
+        <span class="brand-name">Limitless School</span>
+        <span class="brand-jp" lang="ja">領域展開</span>
+      </a>
+
+      <div class="header-nav">
+        <button type="button" class="btn-play" id="play-free-btn">Play Free</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">PLAYER HUB &middot; SEASON 3</p>
+      <h1 id="hero-title" class="hero-title">Everything you need to know to survive the Shibuya Incident.</h1>
+      <p class="hero-subtitle">
+        Answers, walkthroughs and technique breakdowns for Limitless School. Tap a question to open it &mdash; everything stays on one page so you can find what you need fast.
+      </p>
+
+      <div class="search-wrap">
+        <label for="hub-search" class="sr-only">Search guides, techniques and questions</label>
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="8.75" cy="8.75" r="5.5"/>
+          <path d="M13 13l4.25 4.25" stroke-linecap="round"/>
+        </svg>
+        <input
+          type="search"
+          id="hub-search"
+          class="search-input"
+          placeholder="Search guides, techniques and questions"
+          autocomplete="off"
+        >
+        <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+      </div>
+    </section>
+
+    <section id="faq" class="hub-section" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <h2 id="faq-heading" class="section-title">Frequently asked questions</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-count" id="faq-count">6 topics</span>
+      </div>
+
+      <div class="accordion-list" id="faq-list">
+        <!-- FAQ 1 (Open by default) -->
+        <article class="accordion-card is-open" data-item-id="faq-domain" data-keywords="domain expansion unlock shibuya incident sorcerer rank 4 cursed energy barrier domain token instant kill field">
+          <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="panel-faq-domain">
+            <span class="accordion-question">How do I unlock Domain Expansion?</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-faq-domain">
+            <div class="accordion-content">
+              <p class="answer-text">
+                Domain Expansion unlocks after you clear the Shibuya Incident arc and reach Sorcerer Rank 4. Open your character card, tap Domain Expansion and spend Cursed Energy to enter the barrier. A domain lasts three minutes, or until you take lethal damage, and it can be extended once per week with a Domain Token. Keep at least 30% of your energy pool before you enter &mdash; the barrier drains energy continuously while you are inside it, and running dry leaves you exposed in an instant kill field.
+              </p>
+
+              <figure class="domain-figure">
+                <img
+                  src="assets/domain-shrine.png"
+                  alt="Domain barrier formation — Shrine of the Immortal Guard."
+                  class="domain-image"
+                >
+                <figcaption class="domain-caption">Domain barrier formation &mdash; Shrine of the Immortal Guard.</figcaption>
+              </figure>
+
+              <a href="#domain-guide" class="guide-link" data-modal-guide="domain-expansion">
+                Read the full Domain guide <span aria-hidden="true">&rarr;</span>
+              </a>
+
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="faq-domain">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="faq-domain">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 2 -->
+        <article class="accordion-card" data-item-id="faq-points" data-keywords="cursed points currency spend shop upgrades awakening talents shrine pass">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-faq-points">
+            <span class="accordion-question">What are Cursed Points and how do I use them?</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-faq-points" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Cursed Points are the primary progression currency earned from Shibuya Incident waves, Culling bounties, and daily Cursed Spirit hunts. Spend them at the Shrine Altar to upgrade passive technique nodes, purchase Domain Tokens, and unlock alternate sorcerer stances. Prioritize Cursed Energy regeneration nodes before cosmetics so longer barrier phases stay sustainable.
+              </p>
+              <a href="#points-guide" class="guide-link" data-modal-guide="cursed-points">
+                View Cursed Points spending priority <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="faq-points">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="faq-points">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 3 -->
+        <article class="accordion-card" data-item-id="faq-starter" data-keywords="starter sorcerer beginner new player yuji megumi nobara class pick">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-faq-starter">
+            <span class="accordion-question">Which sorcerer should a new player start with?</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-faq-starter" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Most new players have the smoothest early progression with Yuji (Divergent Fist) thanks to his forgiving melee parry window, low Cursed Energy upkeep, and reliable Black Flash procs. If you prefer mid-range zoning and summon control, Megumi offers strong crowd control in Shibuya subway corridors once you unlock Nue at Rank 2.
+              </p>
+              <a href="#starter-guide" class="guide-link" data-modal-guide="starter-sorcerer">
+                Compare all starter sorcerers <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="faq-starter">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="faq-starter">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 4 -->
+        <article class="accordion-card" data-item-id="faq-drain" data-keywords="cursed energy draining fast upkeep passive aura barrier toggle recovery">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-faq-drain">
+            <span class="accordion-question">Why is my Cursed Energy draining so fast?</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-faq-drain" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Rapid drain usually means a sustained technique or Reverse Cursed Aura is still toggled on between waves. Check your HUD ring for active crimson upkeep icons, avoid chaining dash cancels while holding an open Domain barrier, and equip at least two Cursed Residue charms to cut passive drain by 25%.
+              </p>
+              <a href="#drain-guide" class="guide-link" data-modal-guide="energy-management">
+                Read the Cursed Energy upkeep breakdown <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="faq-drain">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="faq-drain">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 5 -->
+        <article class="accordion-card" data-item-id="faq-crossplay" data-keywords="phone pc crossplay cross save same account mobile link sync">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-faq-crossplay">
+            <span class="accordion-question">Can I play on phone and PC with the same account?</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-faq-crossplay" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Yes. Full cross-progression and cross-play are supported between PC, iOS, and Android. Link your Shrine ID in Settings &rarr; Account Sync before launching on a second device so your Sorcerer Rank, Cursed Points, and unlocked Domains carry over immediately.
+              </p>
+              <a href="#crossplay-guide" class="guide-link" data-modal-guide="account-sync">
+                See step-by-step account linking <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="faq-crossplay">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="faq-crossplay">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 6 -->
+        <article class="accordion-card" data-item-id="faq-support" data-keywords="report bug contact support help ticket discord crash issue">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-faq-support">
+            <span class="accordion-question">How do I report a bug or contact support?</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-faq-support" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Open the in-game pause menu, select Diagnostics, and tap Export Session Log to attach your match seed and barrier state automatically. You can also submit a ticket directly from the Support panel in the footer below or share reproducible clips in the Community bug-triage channel.
+              </p>
+              <a href="#support-ticket" class="guide-link" data-modal-guide="support">
+                Open Support &amp; bug report form <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="faq-support">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="faq-support">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="guides" class="hub-section" aria-labelledby="guides-heading">
+      <div class="section-header">
+        <h2 id="guides-heading" class="section-title">Guides &amp; walkthroughs</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-count" id="guides-count">4 collections</span>
+      </div>
+
+      <div class="accordion-list" id="guides-list">
+        <!-- Guide 1 -->
+        <article class="accordion-card" data-item-id="guide-beginner" data-keywords="beginner guide first 30 minutes tutorial setup controls rank">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-guide-beginner">
+            <span class="accordion-question">Beginner guide &mdash; your first 30 minutes</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-guide-beginner" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Start by clearing the Station Concourse training skirmish to unlock dodge-step i-frames and lock-on switching. Spend your initial 400 Cursed Points on Max Energy Pool I and Quick Recovery before entering your first public Shibuya patrol.
+              </p>
+              <a href="#beginner-full" class="guide-link" data-modal-guide="beginner">
+                Open full 30-minute checklist <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="guide-beginner">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="guide-beginner">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Guide 2 -->
+        <article class="accordion-card" data-item-id="guide-combos" data-keywords="cursed energy technique combos black flash cleave dismantle animation cancel">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-guide-combos">
+            <span class="accordion-question">Cursed energy and technique combos</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-guide-combos" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                Chain Light &rarr; Light &rarr; Heavy Guard Break into an immediate Technique activation to cancel recovery frames and build Black Flash resonance. Inside an active Domain barrier, slash techniques gain extended hit-stun, letting you bridge two full skill rotations before your energy dips below 30%.
+              </p>
+              <a href="#combos-full" class="guide-link" data-modal-guide="combos">
+                Inspect frame data &amp; combo routes <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="guide-combos">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="guide-combos">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Guide 3 -->
+        <article class="accordion-card" data-item-id="guide-shibuya" data-keywords="shibuya incident walkthrough stage by stage boss subway veil curtain">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-guide-shibuya">
+            <span class="accordion-question">Shibuya Incident walkthrough, stage by stage</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-guide-shibuya" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                The Shibuya Incident spans five escalating stages: Veil Perimeter, Fukutoshin Concourse, B3F Platform Clash, Shrine Descent, and the Finale Gauntlet. Break the four barrier pylons on B3F before engaging the stage boss to stop continuous Curse spawns.
+              </p>
+              <a href="#shibuya-full" class="guide-link" data-modal-guide="shibuya">
+                Read stage-by-stage boss guide <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="guide-shibuya">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="guide-shibuya">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Guide 4 -->
+        <article class="accordion-card" data-item-id="guide-farming" data-keywords="farm cursed points fastest route bounties subway loop season 3">
+          <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-guide-farming">
+            <span class="accordion-question">Where to farm cursed points the fastest</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 6l4 4 4-4"/>
+            </svg>
+          </button>
+          <div class="accordion-panel" id="panel-guide-farming" hidden>
+            <div class="accordion-content">
+              <p class="answer-text">
+                The fastest solo route in Season 3 is repeating Stage 3 (B3F Platform Clash) on Hard with a Cursed Resonance charm equipped &mdash; clearing the pylon phase in under 90 seconds awards bonus rank multipliers and steady Domain Token fragments.
+              </p>
+              <a href="#farming-full" class="guide-link" data-modal-guide="farming">
+                See Season 3 farming routes <span aria-hidden="true">&rarr;</span>
+              </a>
+              <div class="feedback-bar">
+                <span class="feedback-label">Was this helpful?</span>
+                <div class="feedback-actions">
+                  <button type="button" class="feedback-btn" data-vote="yes" data-topic="guide-farming">Yes</button>
+                  <button type="button" class="feedback-btn" data-vote="no" data-topic="guide-farming">No</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="empty-search" id="empty-search" hidden>
+      <p>No guides, techniques, or questions match "<span id="empty-query"></span>".</p>
+      <button type="button" class="empty-reset" id="empty-reset">Reset search</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2025 Limitless School &mdash; unofficial player guide.</p>
+    </div>
+  </footer>
+
+  <!-- Detail Modal for navigation links, "Read the full guide", and "Play Free" -->
+  <div class="modal-backdrop" id="hub-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow" id="modal-eyebrow">PLAYER HUB</p>
+          <h3 class="modal-title" id="modal-title">Guide Details</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
